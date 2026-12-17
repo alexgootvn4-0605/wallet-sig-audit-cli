@@ -1,0 +1,4 @@
+wallet-sig-audit
+*.test
+*.out
+.DS_Store
